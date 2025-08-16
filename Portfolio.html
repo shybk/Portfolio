@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shoaib Khalid - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <h2 class="logo">Shoaib Khalid</h2>
+      <ul class="nav-links">
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-container">
+      <img src="Img.jpg.jpg" alt="Shoaib Khalid" class="profile-img" />
+      <h1>👋 Hi, I’m <span>Shoaib Khalid</span></h1>
+      <p class="tagline">Frontend Developer | Graphic Designer | Freelancer</p>
+    </div>
+  </header>
+
+  <!-- Profile Section -->
+  <section id="profile" class="section profile-bg">
+    <h2>Profile</h2>
+    <ul class="bullet-list">
+      <li>Startup freelancer with a vision of becoming a successful self-employed professional.</li>
+      <li>Passionate, enthusiastic, and eager to collaborate with industry experts.</li>
+      <li>Strong believer in lifelong learning and continuous improvement.</li>
+      <li>Aim to gain knowledge from experienced professionals and deliver high-quality results.</li>
+      <li>Focused on exceeding client expectations with dedication and creativity.</li>
+    </ul>
+  </section>
+
+  <!-- Work Experience -->
+  <section id="experience" class="section alt-bg">
+    <h2>Work Experience</h2>
+    <ul class="bullet-list">
+      <li>
+        <strong>15 FEB - 15 MAR 2025 | CodeAlpha Internship</strong><br />
+        Role: Frontend Developer  
+        ➤ Successfully handled all assigned tasks.  
+        ➤ Earned certificate and Letter of Recommendation.
+      </li>
+      <li>
+        <strong>2025 - Present | Freelancing</strong><br />
+        Role: Graphic Designer  
+        ➤ Created designs for businesses & startups.  
+        ➤ Completed Canva Pro course at Canva Fluxx/Fluxxion with top rank.
+      </li>
+    </ul>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skills-container">
+      <div>
+        <h3>🎨 Graphic Design</h3>
+        <ul class="bullet-list">
+          <li>Canva Pro</li>
+          <li>Branding & Identity</li>
+          <li>Social Media Post Design</li>
+          <li>Poster & Flyer Design</li>
+          <li>Photo Editing & Retouching</li>
+          <li>UI Design Basics (Figma)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>💻 Frontend Development</h3>
+        <ul class="bullet-list">
+          <li>HTML5, CSS3, JavaScript</li>
+          <li>Bootstrap Framework</li>
+          <li>Git & GitHub</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section alt-bg">
+    <h2>Education</h2>
+    <ul class="bullet-list">
+      <li>
+        <strong>FSc (Pre-Medical)</strong> (2020-2022)<br />
+        The Professors Grammar College | Jalalpur Pirwala
+      </li>
+      <li>
+        <strong>B.S Computer Science (Undergraduate)</strong> (2024-2028)<br />
+        The Islamia University of Bahawalpur
+      </li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <ul class="bullet-list">
+      <li>📞 03260625800</li>
+      <li>📧 shoaibkhalid281@gmail.com</li>
+      <li>📍 Fauji Basti Chowk, Bahawalpur</li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Shoaib Khalid | All Rights Reserved</p>
+  </footer>
+
+  <!-- JavaScript for Smooth Scroll -->
+  <script>
+    document.querySelectorAll('.nav-links a').forEach(anchor => {
+      anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+  </script>
+</body>
+</html>
